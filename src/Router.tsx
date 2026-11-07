@@ -1,21 +1,12 @@
-import { createBrowserRouter } from "react-router-dom";
+import {createBrowserRouter} from "react-router-dom";
 import App from "./App";
-import GlavniyDiv from "./GlavniyDiv";
-import Header from "./Header";
+
+import CartPage from "./CartPage";
+
 
 const router = createBrowserRouter([
-  {
-    path: "/",
-    element: <App />
-  },
-  {
-    path: "/glavniy",
-    element: <GlavniyDiv />
-  },
-  {
-    path: "/header",
-    element: <Header />
-  }
+  {path: "/", element: <App/>},
+  {path: "/cart", element: <CartPage/>}
 ]);
 
 export default router;
