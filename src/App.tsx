@@ -113,7 +113,7 @@ function App() {
                     alt={p.title} />
                   </div>
                   <div className="card__text" onClick={() => handleCardClick(p)}>
-                    <p className="card__title">Premium Design <br />{p.title}</p>
+                    <p className="card__title">Premium Design Hi<br />{p.title}</p>
                     <p className="card__description">Stylish and durable product,<br /> perfect for everyday use.</p>
                   </div>
                   <div className="card__footer">
