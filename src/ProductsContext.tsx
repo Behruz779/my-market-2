@@ -1,5 +1,5 @@
 import {useReducer, createContext,} from "react";
-import type {IAction, IData,} from "./Type.ts";
+import type {IAction, IData,IProduct} from "./Type.ts";
 
 export const DataContext = createContext<any>(null)
 export const DispatchContext = createContext<any>(null)
@@ -10,19 +10,47 @@ function ProductsContext({children}: any) {
   }
 
   const reducer = (state: IData, action: IAction): IData => {
-    console.log(action)
-    switch (action.type) {
-      case 'ALL':
-        return state
-      case 'ADD':
-        return{
-          ...state,
-          cart:[...state.cart,action.data]
+  switch (action.type) {
+    case 'SET_PRODUCTS':
+      return {
+        ...state,
+        products: action.data
+      };
+
+    case 'ADD': {
+      const existingIndex = state.cart.findIndex(
+        (item: IProduct) => String(item._id) === String(action.data._id)
+      );
+
+      if (existingIndex > -1) {
+        const updatedCart = [...state.cart];
+        updatedCart[existingIndex] = {
+          ...updatedCart[existingIndex],
+          quantity: (updatedCart[existingIndex].quantity || 1) + 1
         };
-      default:
-        return state;
+        return {
+          ...state,
+          cart: updatedCart
+        };
+      } else {
+        return {
+          ...state,
+          cart: [...state.cart, { ...action.data, quantity: 1 }]
+        };
+      }
     }
-  };
+
+    case 'REMOVE':
+      return {
+        ...state,
+        cart: state.cart.filter(
+          (item: IProduct) => String(item._id) !== String(action._id)
+        )
+      };
+    default:
+      return state;
+  }
+};
 
   const [products, dispatch] = useReducer(reducer, initialState)
 
