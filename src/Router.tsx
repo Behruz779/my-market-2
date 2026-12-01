@@ -3,6 +3,7 @@ import App from "./App";
 
 import CartPage from "./CartPage";
 import ProductDetailPage from "./ProductDetailPage";
+import Footer from "./Footer";
 
 
 const router = createBrowserRouter([
@@ -12,6 +13,7 @@ const router = createBrowserRouter([
     path: "/product/:id",
     element: <ProductDetailPage/>,
   },
+  {path: "Footer", element: <Footer/>},
 ]);
 
 export default router;

@@ -6,7 +6,7 @@ import { useContext, useEffect, useState } from "react";
 import { Carousel } from 'antd';
 import {  DispatchContext } from "./ProductsContext.tsx";
 import type { IProduct } from "./Type.ts";
-import Footer from "./footer.tsx";
+import Footer from "./Footer.tsx";
 
 function App() {
   const dispatch = useContext(DispatchContext);
@@ -60,7 +60,7 @@ function App() {
 
         <div className="headerPageCart">
           <Link to="/cart">
-            <MdOutlineShoppingCart fontSize={38} color="white" cursor="pointer" />
+            <MdOutlineShoppingCart fontSize={35} color="white" cursor="pointer" />
           </Link>
           <FaRegCommentDots
             fontSize={35}
@@ -109,7 +109,7 @@ function App() {
                 <div className="card__content">
                   <div className="card__badge">NEW</div>
                   <div style={{ backgroundColor: "#a78bfa", width: '100%' }} className="card__image"><img src={p.image}
-                    onClick={() => handleCardClick(p.id)}
+                    onClick={() => handleCardClick(p._id)}
                     alt={p.title} />
                   </div>
                   <div className="card__text" onClick={() => handleCardClick(p)}>

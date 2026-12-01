@@ -28,7 +28,7 @@ header {
   width: 50px;
   height: 50px;
   border-radius: 100%;
- margin-left: 40px;
+  margin-left: 40px;
 
 
 }
@@ -38,18 +38,28 @@ header {
 
 .b1 {
   width: 20%;
-  font-size:30px;
-  color: rgb(239, 231, 247);
-  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-  margin-left: 40px;
-  
-}
-.b11{
-  font-size:35px;
+  font-size: 35px;
   color: rgb(239, 231, 247);
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   margin-left: 50px;
-  
+
+}
+
+.b11 {
+  font-size: 35px;
+  color: rgb(239, 231, 247);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin-left: 20px;
+
+}
+
+.headerimg2 {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  margin-left: 40px;
+
+
 }
 
 .searchDiv {
@@ -84,21 +94,24 @@ header {
   cursor: pointer;
 }
 
-.headerPageCart{
+
+
+.headerPageCart {
   width: 40%;
-  height: 100px;
+  height: 80px;
   display: flex;
-  justify-content:center;
+  justify-content: center;
   align-items: center;
   margin-left: 300px;
-  
+
   gap: 35px;
 
 }
-.headerPageCart2{
-  height: 100px;
+
+.headerPageCart2 {
+  height: 80px;
   display: flex;
-  justify-content:center;
+  justify-content: center;
   align-items: center;
   margin-left: 1000px;
 
@@ -118,12 +131,12 @@ header {
   margin-top: 80px;
   border-radius: 20px;
   color: black;
-   
+
 }
 
-.Kars{
+.Kars {
   border-radius: 20px;
-  
+
 }
 
 
@@ -157,7 +170,7 @@ header {
   border: 1px solid rgba(255, 255, 255, 0.2);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
     Ubuntu, Cantarell, sans-serif;
-    
+
 }
 
 .card__shine {
@@ -283,7 +296,6 @@ header {
   transform: scale(0.9);
 }
 
-/* Hover Effects */
 .card:hover {
   transform: translateY(-10px);
   box-shadow:
@@ -336,12 +348,11 @@ header {
   animation: pulse 1.5s infinite;
 }
 
-/* Active State */
+
 .card:active {
   transform: translateY(-5px) scale(0.98);
 }
 
-/* Animations */
 @keyframes shine {
   0% {
     background-position: -100% 0;
@@ -371,48 +382,34 @@ header {
 .card img {
   border: none;
   box-shadow: none;
-  padding:0px  ;
+  padding: 0px;
   background-color: white;
   border-radius: 0px;
 }
 
 
 
-.backbtn{
-  width: 100px;
-  height: 50px;
-  border: 1px solid black;
-  background-color: black;
-  border-radius: 50px;
-}
+.pCart2 {
 
-:hover.backbtn{
-  color: red;
-  cursor: pointer;
-  border: 1px solid red;
-}
-
-
-.pCart2{
-   
   width: 700px;
-  height:350px;
-  border-radius: 8px; 
+  height: 350px;
+  border-radius: 8px;
   padding: 10px;
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 80px;
   box-shadow: 0px 0px 50px 0px rgba(12, 12, 12, 0.3);
-   
-  border-radius:20px ;
+  background-color: rgb(255, 255, 255);
+  border-radius: 20px;
+
+
 }
 
-.pCart2img{
+.pCart2img {
   width: 300px;
-  height:200px;
-  
- 
+  height: 200px;
+
 }
 
 .cart-price {
@@ -431,7 +428,7 @@ header {
   margin: 0;
 }
 
-.cartMapG{
+.cartMapG {
   width: 100%;
   display: flex;
   justify-content: space-around;
@@ -441,74 +438,90 @@ header {
 
 
 
-.CartMap{
+.CartMap {
   width: 60%;
   height: auto;
   display: flex;
   flex-direction: column;
   gap: 20px;
- 
+
   padding: 50px;
 }
 
 
-.totalPrice{
+.totalPrice {
   width: 450px;
   height: 500px;
   position: sticky;
   top: 150px;
-  
+
   padding: 50px;
   color: black;
-  border-radius:20px ;
+  border-radius: 20px;
   box-shadow: 0px 0px 50px 0px rgba(0, 0, 0, 0.3);
   background: white;
 
-  
+
 }
 
-.Diyor{
+.Diyor {
   display: flex;
   flex-direction: column;
   gap: 30px;
 }
 
 
-.pCart2img2{
+.pCart2img2 {
 
   width: 250px;
-  height: 250px;
+  height: 290px;
   border-radius: 20px;
-  box-shadow: 0px 0px 100px 0px rgba(232, 2, 2, 0.3);
+  box-shadow: 0px 0px 100px 0px rgba(16, 16, 16, 0.3);
+  margin-left: 50px;
 
 }
 
-.textCart2{
+.textCart2 {
   width: 300px;
   height: 200px;
   border-radius: 20px;
   margin-right: 50px;
   font-size: 20px;
-  display: flex;
-  flex-direction: column;
   gap: 20px;
   color: black;
   font-family: Arial, Helvetica, sans-serif;
   text-align: center;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items:flex-start;
   justify-content: center;
 }
 
-.cart-quantity2{
-  border: 1px solid white;
+.removeBtn{
+  color: rgb(255, 255, 255);
+  font-size: 14px;
+  border: 1px solid red;
   padding: 10px;
-  
-  
+  border-radius: 100%;
+  background-color: red;
+  margin-left: 218px;
+  cursor: pointer;
 }
 
-.footer{
+:hover.removeBtn{
+  background-color: rgb(255, 0, 0);
+  color: yellow;
+ 
+}
+
+.cart-quantity2 {
+  border: 1px solid white;
+  padding: 10px;
+
+
+}
+
+.footer {
   width: 100%;
   height: 600px;
   display: flex;
@@ -518,7 +531,7 @@ header {
 
 
 
-.footer2{
+.footer2 {
   width: 100%;
   height: 400px;
   background: linear-gradient(135deg, rgb(242, 9, 9), hsl(0, 63%, 55%));
@@ -530,7 +543,7 @@ header {
 
 }
 
-.tok1{
+.tok1 {
   width: 200px;
   height: 300px;
   display: flex;
@@ -538,9 +551,9 @@ header {
   justify-content: center;
   align-items: center;
   text-align: center;
-  
+
 }
 
-ol li{
+ol li {
   padding: 10px;
 }
