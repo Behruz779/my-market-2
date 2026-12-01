@@ -31,9 +31,9 @@ function App() {
   }
 
 
-  const handleCardClick = (id) => {
-    navigate(`/product/${id._id}`);
-  };
+  const handleCardClick = (_id: string | number) => {
+  navigate(`/product/${_id}`);
+};
 
 
   return (
@@ -112,7 +112,7 @@ function App() {
                     onClick={() => handleCardClick(p._id)}
                     alt={p.title} />
                   </div>
-                  <div className="card__text" onClick={() => handleCardClick(p)}>
+                  <div className="card__text" onClick={() => handleCardClick(p._id)}>
                     <p className="card__title">Premium Design Hi<br />{p.title}</p>
                     <p className="card__description">Stylish and durable product,<br /> perfect for everyday use.</p>
                   </div>

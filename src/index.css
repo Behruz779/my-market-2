@@ -476,7 +476,6 @@ header {
   width: 250px;
   height: 290px;
   border-radius: 20px;
-  box-shadow: 0px 0px 100px 0px rgba(16, 16, 16, 0.3);
   margin-left: 50px;
 
 }
@@ -556,4 +555,60 @@ header {
 
 ol li {
   padding: 10px;
+}
+
+
+
+.detailPage{
+
+  width: 100%;
+  height: auto;
+  background-color:red;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.detailCard{
+  width: 1200px;
+  height: 650px;
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  background-color: teal;
+  border: 5px solid blue;
+  position: fixed;
+  top: 50px;
+}
+
+.detailImg{
+  width: 400px;
+  height: 400px;
+}
+
+
+.detailInfo{
+  width: 400px;
+  height: 300px;
+  border: 2px solid black;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 25px;
+}
+
+
+.addDetailBtn{
+  border: 1px solid  red;
+  background-color: red;
+  color:  white;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 50px;
+  margin-top: 100px;
+
 }
