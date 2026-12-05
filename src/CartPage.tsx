@@ -5,6 +5,8 @@ import { FaRegCommentDots } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { IoHomeOutline } from "react-icons/io5";
 import Footer from "./Footer";
+import { IoTrashBinOutline } from "react-icons/io5";
+
 
 function CartPage() {
   const data = useContext(DataContext);
@@ -59,7 +61,8 @@ function CartPage() {
                       className="removeBtn"
                       onClick={() => handleRemove(item._id)}
                     >
-                      Remove
+                     <IoTrashBinOutline fontSize={28}/>
+
                     </button>
                   </div>
                 </div>

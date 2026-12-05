@@ -492,25 +492,24 @@ header {
   text-align: center;
   display: flex;
   flex-direction: column;
-  align-items:flex-start;
+  align-items: flex-start;
   justify-content: center;
 }
 
-.removeBtn{
-  color: rgb(255, 255, 255);
-  font-size: 14px;
-  border: 1px solid red;
+.removeBtn {
+
+  color: rgb(9, 9, 9);
   padding: 10px;
-  border-radius: 100%;
-  background-color: red;
-  margin-left: 218px;
+  margin-left: 230px;
   cursor: pointer;
+
 }
 
-:hover.removeBtn{
-  background-color: rgb(255, 0, 0);
-  color: yellow;
- 
+:hover.removeBtn {
+  color: rgb(255, 0, 0);
+  box-shadow: 10px 10px 10px 2px rgba(34, 60, 80, 0.2) inset;
+  border-radius: 30%;
+
 }
 
 .cart-quantity2 {
@@ -559,56 +558,82 @@ ol li {
 
 
 
-.detailPage{
-
+.detailPage {
   width: 100%;
-  height: auto;
-  background-color:red;
+  height: 660px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
-.detailCard{
+.ProductdetailDiv {
+  width: 100%;
+}
+
+.detailCard {
   width: 1200px;
-  height: 650px;
+  height: 660px;
   display: flex;
-  justify-content:space-around;
+  justify-content: space-around;
   align-items: center;
-  background-color: teal;
-  border: 5px solid blue;
-  position: fixed;
-  top: 50px;
+  background-color: rgb(252, 255, 255);
+  box-shadow: 0px 0px 50px 0px rgba(34, 60, 80, 0.3);
+  margin-top: 16px;
+  border-radius: 30px;
 }
 
-.detailImg{
+.detailImg {
   width: 400px;
-  height: 400px;
+  height: 460px;
+  border-radius: 20px;
 }
 
 
-.detailInfo{
+.detailInfo {
   width: 400px;
-  height: 300px;
-  border: 2px solid black;
+  height: 350px;
   color: black;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 10px;
   font-size: 25px;
 }
 
 
-.addDetailBtn{
-  border: 1px solid  red;
+.addDetailBtn {
+  border: 1px solid red;
   background-color: red;
-  color:  white;
-  padding: 10px;
+  color: white;
+  padding: 15px;
   font-size: 20px;
   border-radius: 50px;
-  margin-top: 100px;
+  margin-top: 20px;
+  
 
+}
+
+
+.backbtn {
+  color: red;
+  width: 50px;
+  height: 50px;
+  font-size: 36px;
+  cursor: pointer;
+  border-radius: 100%;
+  background-color: white;
+  position: relative;
+  top: 80px;
+  left: 550px;
+}
+
+
+.cart-quantity3{
+ 
+  margin-top: 30px;
+  box-shadow: 10px 10px 10px 2px rgba(34, 60, 80, 0.2) inset;
+  padding: 10px;
+  border-radius: 10px;
 }
