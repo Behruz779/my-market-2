@@ -1,12 +1,10 @@
-import { Link, useNavigate } from "react-router-dom";
-import { MdOutlineShoppingCart } from "react-icons/md";
-import { FaSearch } from "react-icons/fa";
-import { FaRegCommentDots } from "react-icons/fa";
+import {  useNavigate } from "react-router-dom";
 import { useContext, useEffect, useState } from "react";
 import { Carousel } from 'antd';
 import {  DispatchContext } from "./ProductsContext.tsx";
 import type { IProduct } from "./Type.ts";
 import Footer from "./Footer.tsx";
+import Header from "./Header.tsx";
 
 function App() {
   const dispatch = useContext(DispatchContext);
@@ -38,37 +36,9 @@ function App() {
 
   return (
     <div>
-      <header>
-        <div className="icon-uzum">
-          <img src="./market2.png" alt="" className="headerimg" />
-        </div>
-        <b className="b1">My Market</b>
 
-        <div className="searchDiv">
-          <input
-            className="searchInput"
-            type="text"
-            placeholder="Search products"
-          />
-          <FaSearch
-            fontSize={30}
-            color="white"
-            className="searchicon"
-            width={100} height={100}
-          />
-        </div>
-
-        <div className="headerPageCart">
-          <Link to="/cart">
-            <MdOutlineShoppingCart fontSize={35} color="white" cursor="pointer" />
-          </Link>
-          <FaRegCommentDots
-            fontSize={35}
-            color="white"
-            cursor='pointer'
-          />
-        </div>
-      </header>
+      <Header/>
+      
 
       <div className=" GlavniyDiv">
 

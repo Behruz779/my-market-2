@@ -14,7 +14,6 @@ function ProductDetailPage() {
   const [loading, setLoading] = useState<boolean>(false);
 
   const contextProducts: IProduct[] = data?.products || [];
-  const cart: IProduct[] = data?.cart || [];
 
 
   useEffect(() => {
@@ -82,11 +81,6 @@ function ProductDetailPage() {
             <p className="detailPrice">
               <b>Price:</b> ${product.price}
             </p>
-            {cart.map((item: IProduct) => (                                                                       
-                                <p className="cart-quantity3">Count:{item.quantity || 1}</p>
-
-                          ))}
-
             <button className="addDetailBtn" onClick={handleAddToCart}>
               Add to Cart
             </button>
