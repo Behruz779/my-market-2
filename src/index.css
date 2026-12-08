@@ -56,7 +56,7 @@ header {
 
 
 .searchDiv {
-  width: 1000px;
+  width: 600px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -69,7 +69,7 @@ header {
 }
 
 .searchInput {
-  width: 500px;
+  width:500px;
   height: 40px;
   border: 1px solid rgb(0, 0, 0);
   border-radius: 10px;
@@ -91,7 +91,7 @@ header {
 
 
 .headerPageCart {
-  width: 20%;
+  width: 30%;
   height: 80px;
   display: flex;
   justify-content: center;
