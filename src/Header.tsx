@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 
 function Header() {
     return (
-        <div><header>
+        <header>
             <Link to={'/'} className="LinkHeader"><div className="icon-uzum">
                 <img src="./market2.png" alt="" className="headerimg" />
             </div>
@@ -37,7 +37,7 @@ function Header() {
                     cursor='pointer'
                 />
             </div>
-        </header></div>
+        </header>
     )
 
 

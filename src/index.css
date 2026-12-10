@@ -16,9 +16,8 @@ header {
   align-items: center;
   justify-content: space-between;
   gap: 50px;
-  box-shadow: 0px 0px 50px 0px rgba(34, 60, 80, 0.3);
   position: sticky;
-  top: 0;
+  top: 0px;
   z-index: 9999;
   box-shadow: 0 0 10px #1b1a1a,
     0 0 20px #111010,
@@ -595,11 +594,15 @@ ol li {
   background-color: red;
   color: white;
   padding: 15px;
-  font-size: 20px;
+  font-size: 18px;
   border-radius: 50px;
   margin-top: 20px;
   
+}
 
+:hover.addDetailBtn{
+  color: yellow;
+  cursor: pointer;
 }
 
 
@@ -658,4 +661,36 @@ ol li {
   font-size: 28px;
   position: relative;
   bottom: 120px;
+}
+
+.GoShop{
+  z-index: 88;
+  padding: 12px;
+  position: relative;
+  bottom: 100px;
+  border-radius: 20px;
+  background-color: red;
+  font-size: 20px;
+  cursor: pointer;
+   box-shadow: 0 0 10px #bf1f1f,
+    0 0 20px #d30b0b,
+    0 0 40px #d5c9c9;
+
+}
+
+:hover.GoShop{
+  color: yellow;
+}
+
+
+.totalPriceAll{
+  font-size: 20px;
+}
+
+.totalPrice{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }

@@ -4,12 +4,13 @@ import type { IProduct } from "./Type";
 import Footer from "./Footer";
 import { IoTrashBinOutline } from "react-icons/io5";
 import Header from "./Header";
+import { useNavigate } from "react-router-dom";
 
 function CartPage() {
   const data = useContext(DataContext);
   const dispatch = useContext(DispatchContext);
   const cart: IProduct[] = data?.cart || [];
-
+  const navigate=useNavigate()
   const handleRemove = (_id: string | number) => {
     if (dispatch) {
       dispatch({ type: "REMOVE", _id });
@@ -27,6 +28,11 @@ function CartPage() {
       _id
     })
   }
+const totalPrice = cart.reduce((sum, item) => {
+  const price = Number(item.price) || 0;
+  const quantity = item.quantity || 1;
+  return sum + price * quantity;
+}, 0);
 
   
 
@@ -39,6 +45,7 @@ function CartPage() {
           <p className="PustoyCart">
            <img src="./empty-cart.png" alt="" className="EmptyCart"/>
            <h1 className="Emptytext">Your cart is empty</h1>
+           <button onClick={()=>navigate(-1)} className="GoShop">Go Shop</button>
             </p>
         ) : (
           <div className="cartMapG">
@@ -72,6 +79,7 @@ function CartPage() {
             </div>
            <div className="totalPrice">
   <h3>Total Price</h3>
+  <p className="totalPriceAll">${totalPrice}</p>
   
 </div>
           </div>
